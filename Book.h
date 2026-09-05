@@ -13,6 +13,7 @@ public:
     int id;
     string name;
     string author;
+    string category;
     bool issued;
     string issuedTo;
 
@@ -21,6 +22,7 @@ public:
         id = 0;
         name = "";
         author = "";
+        category = "";
         issued = false;
         issuedTo = "None";
     }
