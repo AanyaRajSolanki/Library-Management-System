@@ -1,41 +1,56 @@
 # Library Management System
 
-A console-based Library Management System developed using C++ with Object-Oriented Programming (OOP) and file handling.
+A console-based Library Management System developed in C++ using Object-Oriented Programming (OOP) and file handling.
 
 ## Features
 
 - Add new books
 - Display all books
-- Search books
-- Issue a book
-- Return a book
+- Search books by ID or name
+- Issue books to students
+- Return books
+- Calculate late return fine
+- Update book details
 - Delete books
-- Store library data using file handling
-- Simple console-based menu
+- Member management
+- Book and member data storage using files
 
 ## Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
 - File Handling
-- Standard C++ Libraries
+- C++ Standard Library
 
-## OOP Concepts Used
+## Project Structure
+
+- `Book.h` - Book class declaration
+- `Book.cpp` - Book class functions
+- `Library.h` - Library class declaration
+- `Library.cpp` - Library management functions
+- `Member.h` - Member class declaration
+- `Member.cpp` - Member class functions
+- `main.cpp` - Program entry point
+- `library_data.txt` - Stores library data
+
+## How to Run
+
+1. Download or clone the repository.
+2. Compile the C++ source files.
+3. Run the generated executable.
+4. Use the menu options to manage books and members.
+
+## Concepts Used
 
 - Classes and Objects
 - Encapsulation
-- Member Functions
-- Constructors
-- Data Members
+- Arrays
+- Functions
+- Conditional Statements
+- Loops
+- File Handling
+- Menu-driven Programming
 
-## File Structure
+## Author
 
-```text
-Library-Management-System/
-│
-├── Book.h
-├── Book.cpp
-├── Library.cpp
-├── main.cpp
-├── library.exe
-└── README.md
+Aanya Raj Solanki
